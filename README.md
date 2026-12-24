@@ -159,8 +159,4 @@ Offline mock models allow repeatable testing without requiring live LLM API call
 - Extended model evaluation benchmarks.
 - Human-in-the-loop approval workflows.
 
-## Limitations
 
-AI-generated patches require human review. Passing automated tests does not guarantee complete correctness. Use isolated Docker execution for untrusted code.
-
-Applicable third-party copyright and license notices must be retained.
