@@ -1,11 +1,4 @@
-# RepoMind
-
-RepoMind is a maintained derivative of PatchPilot, originally authored by Hardik (MIT). See [NOTICE.md](NOTICE.md) for provenance and changes. The existing screenshots illustrate the inherited dashboard.
-
-[![CI](https://github.com/hrdk6/RepoMind/actions/workflows/ci.yml/badge.svg)](https://github.com/hrdk6/RepoMind/actions/workflows/ci.yml)
-[![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
-[![Dashboard: React + TypeScript](https://img.shields.io/badge/dashboard-React%20%2B%20TypeScript-3178C6?logo=typescript&logoColor=white)](apps/web)
-[![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f)](LICENSE)
+# RepoMi
 
 **An autonomous repository-level bug-fix agent, and the evaluation platform that
 tells you whether it actually works.**
